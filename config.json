@@ -1,0 +1,11 @@
+{
+  "printer": {
+    "type": "windows",
+    "name": "EPSON",
+    "cols": 32
+  },
+  "store": {
+    "name": "Otapon Coffee"
+  },
+  "dev_mode": false
+}

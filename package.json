@@ -1,0 +1,24 @@
+{
+  "name": "kasir",
+  "version": "1.0.0",
+  "description": "Sistem Kasir Cafe",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "rebuild": "electron-rebuild -f -w better-sqlite3",
+    "test": "node test-trx.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "electron": "^28.3.3",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^3.6.0",
+    "electron-rebuild": "^3.2.9"
+  }
+}
